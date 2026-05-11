@@ -7,7 +7,7 @@
 
 [4. Баг-репорты](https://docs.google.com/spreadsheets/d/1QICqkDVq886b0SKxhw-S7P5KMwdDysVPETBN3GJ4qdU/edit?gid=454479584#gid=454479584)
 
-# Тестирование фичи: от тест-анализа до баг-репорта
+# Тестирование фичи. Поле «Часы»
 
 ## Задание
 
